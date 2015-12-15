@@ -29,4 +29,15 @@ Mise en place d'un character design
 
 #### Commentaire
 
-Ici, peu de travail sur la partie technique du projet. Beaucoup de réflexions sur la composante visuelle, et beaucoup de créations et ajouts sur cette partie visuelle. L'identité visuelle du jeu commence doucement à se créer.
+Ici, peu de travail sur la partie technique du projet. Beaucoup de réflexions sur la composante visuelle, et beaucoup de créations et ajouts sur cette partie visuelle. L'univers du jeu commence doucement à se créer.
+
+#### Synthèse générale
+
+Un ajout majeur à ce stade, nous allons donner formes à nos entités!
+
+Nous avons : 
+
+* Lancement d'une scène dans le Game Engine
+* Se déplacer dans cette scène (latéraux + saut)
+* Lancer un projectile
+* Personnage animé
