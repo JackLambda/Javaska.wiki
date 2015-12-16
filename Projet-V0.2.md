@@ -1,6 +1,6 @@
 ## Objectif principal : 
 
-Créer et ajouter d'une fonction "Attaquer" pour l'entité "Player", attaque qui lancera un projectile
+Création et ajout d'une fonction "Attaquer" pour l'entité "Player", attaque qui lancera un projectile
 
 #### Commentaire
 
@@ -27,7 +27,12 @@ Dans cette version, nous allons donc :
 * Réflexion et recherche sur le système de points de vie
 * Création d'un attribut / d'une classe "Point de vie" pour l'entité "Player"
 
-#### Sous-objectif 2 : 
+#### Sous-objectif 2 : Projectile à tous les étages
+
+* Dans le Game Engine, nous allons créer une nouvelle entité "Projectile", qui sera le résultat de notre action "Attaquer". Cette entité se verra attribuer des parametres un peu plus tard.
+* Nous allons maintenant définir un point d'origine pour "Projectile", point duquel il partira lors de l'action "Attaquer". Grâce à la création de ce point, nous allons pouvoir commencer nos essais de tire et nos parametrages.
+* Nous allons à présent effectuer les premiers parametrages du projectile, pour qu'il réponde à nos critères (dynamisme, nerveux, fluide...). Nous allons donc jouer sur sa vitesse, son acceleration, sa taille et son rapport à la gravité.
+* Pour finir, nous allons lui ajouter un attribut de collision, car comment toucher l'ennemi si le Game Engine ne détecte pas que le projectile touche la cible ?
 
 #### Commentaire
 
