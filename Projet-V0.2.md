@@ -1,14 +1,33 @@
 ## Objectif principal : 
 
-Ajout d'une fonction "Attaquer" pour l'entité "Player"
+Créer et ajouter d'une fonction "Attaquer" pour l'entité "Player", attaque qui lancera un projectile
 
-#### Sous-objectif 1 : Qu'est-ce que cela implique ?
+#### Commentaire
 
-* Mise en place d'un système de santé (Ajout d'une propriété "Point de vie" à l'entité "Player")
-* Mise en place d'un système d'attaque : Grosseur du projectile ? ; Gravité ? ; Tire rectiligne ? ; Vitesse du projectile ? ;
-* Mise en place d'une physique sur le projectile (Collision nécessaire pour déclencher un trigger. Si projectile touche Player, alors Point de vie perdu)
-* Système d'attaque : Visée à la souris = Get cursor position ; Le projectile est tiré en direction du curseur de la souris
-* Réflexion sur la collision du projectile : Définition d'une Hitbox ? ; Pixel perfect ? ;
+Avant de se lancer à bras le corps dans cette étape, posons nous quelques questions. Comment fonctionne précisement une fonction "Attaquer" et, dans notre cas, un lancement de projectile ?
+
+Plusieurs choses rentrent en comptes. Nous devons tout d'abord créer une entité "Porjectile", qui sera la base de notre attaque. Ensuite, il faut réfléchir à l'avenir, et comme un système de skin sera mis en place, nous devons réflechir à comment procéder pour que lorsque le joueur changera son skin d'armes (arme + boule d'énergie + apparance projectile), l'apparance du projectile s'adapte immédiatement.
+
+Ensuite, le projectile ne tombe pas du ciel par magis, il va donc falloir lui attribuer un point d'origine (point de départ du projectile et de l'animation). Nous devons ensuite parametrer des attributs pour le projectile qui vont définir sa dynamique dans le gameplay (vitesse, acceleration, rapport à la gravité...). De plus, pour qu'une attaque soit effective, elle doit toucher sa cible, un système de collision doit donc être instaurer sur le projectile.
+
+Pour finir, à quoi sert une attaque ? -> à affaiblir / tuer sa cible. Comment tuer un être immortel ? Eh oui, notre entité "Player" n'a pas d'attribut "Point de vie", comment pourrait-on les faire descendre à 0 pour le tuer alors ? -> NOus devons donc créer un attribut "Point de vie" pour l'entité "Player".
+
+#### Synthèse V0.2
+
+Dans cette version, nous allons donc :
+
+* Créer un attribut "Point de vie"
+* Créer une entité "Projectile"
+* Définir un point d'origine de "Projectile"
+* Parametrer "Projectile" (Vitesse...)
+* Créer et ajouter une collision à "Projectile"
+
+#### Sous-objectif 1 : Et iSBq dit "Que la vie soit !"
+
+* Réflexion et recherche sur le système de points de vie
+* Création d'un attribut / d'une classe "Point de vie" pour l'entité "Player"
+
+#### Sous-objectif 2 : 
 
 #### Commentaire
 
