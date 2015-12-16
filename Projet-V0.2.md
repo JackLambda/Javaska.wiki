@@ -22,7 +22,7 @@ Dans cette version, nous allons donc :
 * Parametrer "Projectile" (Vitesse...)
 * Créer et ajouter une collision à "Projectile"
 
-#### Sous-objectif 1 : Et iSBq dit "Que la vie soit !"
+#### Sous-objectif 1 : Et iSbq dit "Que la vie soit !"
 
 * Réflexion et recherche sur le système de points de vie
 * Création d'un attribut / d'une classe "Point de vie" pour l'entité "Player"
