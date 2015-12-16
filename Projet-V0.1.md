@@ -8,13 +8,13 @@ Faire ses premiers pas avec le Game Engine (Game Maker) et lancer une scène fon
 * Créer une scène basique comprenant "Bloc 1" représentant le sol, "Bloc 2" représentant un obstacle quelconque et "Bloc 3" représentant l'entité "Player"
 * Lancer la scène qui vient d'être créée -> Tout tombe / l'entité physique "Player" traverse le sol -> Sous-objectif 2
 
-####Sous-objectif 2 : Le rituel de Newton
+#### Sous-objectif 2 : Le rituel de Newton
 
 * Attribuer des paramètres spécifiques aux blocs -> Mise en place d'une première version de collisions
 * Ajout d'attributs physiques (placement, gravité...)
 * Création et ajout de la fonction "Saut" sur la touche ESPACE
 
-##### Sous-objectif 3 : Lève toi et marche !
+#### Sous-objectif 3 : Lève toi et marche !
 
 * Créer un script à attribuer à l'entité "Player"
 * Experimenter du code dessus, dans le but d'attribuer des touches à des fonctions de déplacements latéraux (Q -> Déplacement latérale gauche ; D -> Déplacement latérale droite)
