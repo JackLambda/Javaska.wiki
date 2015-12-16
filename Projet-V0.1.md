@@ -1,22 +1,28 @@
 ## Objectif principal
 
-Chargement + lancement d'une session de jeu fonctionnel
+Faire ses premiers pas avec le Game Engine (Game Maker) et lancer une scène fonctionnelle
 
-#### Sous-objectif 1 : Prendre le Game Engine en mains
+#### Sous-objectif 1 : On démarre la tondeuse
 
-* Premier pas avec le Game Engine
-* Codage basique et expérimental
+* Démarrer Game Maker et créer un nouveau projet
+* Créer une scène basique comprenant "Bloc 1" représentant le sol, "Bloc 2" représentant un obstacle quelconque et "Bloc 3" représentant l'entité "Player"
+* Lancer la scène qui vient d'être créée -> Tout tombe / l'entité physique "Player" traverse le sol -> Sous-objectif 2
 
-####Sous-objectif 2 : Déplacements latéraux + saut fonctionnel
+####Sous-objectif 2 : Le rituel de Newton
 
-* Réflexion(s) et recherche(s) sur la gestion des collisions
-* Réflexion(s) et recherche(s) sur le paramétrage des déplacements (vitesse, accélération...)
-* Rédaction et mise en place -> code déplacements latéraux
-* Rédaction et mise en place -> code Saut
+* Attribuer des paramètres spécifiques aux blocs -> Mise en place d'une première version de collisions
+* Ajout d'attributs physiques (placement, gravité...)
+* Création et ajout de la fonction "Saut" sur la touche ESPACE
 
-##### Commentaire
+##### Sous-objectif 3 : Lève toi et marche !
 
-Ici le but est de faire ses premiers pas avec le Game Engine. Pas de rendu visuel, ce n'est pas la priorité à ce stade du développement. Les objectifs sont de réussir à lancer une session de jeu, de faire apparaître une entité phyisique "Player", qu'elle ne tombe pas dans le vide (donc gestion basique de collisions), et qu'on puisse la déplacer (déplacements latéraux + saut).
+* Créer un script à attribuer à l'entité "Player"
+* Experimenter du code dessus, dans le but d'attribuer des touches à des fonctions de déplacements latéraux (Q -> Déplacement latérale gauche ; D -> Déplacement latérale droite)
+* Réflexion et experimentation sur les attributs physiques de l'entité "Player"
+
+#### Commentaire
+
+Pour cette première ébauche V0.1, rien de spéctaculaire mais on commence tranquillement à poser les bases de ce qui sera développer au fil des versions.
 
 Cela sera également une première approche de la configuration de la physique de l'entité "Player" (Acceleration, vitesse, gravité...).
 
