@@ -4,7 +4,7 @@ Faire ses premiers pas avec le Game Engine (Game Maker) et lancer une scène fon
 
 #### Sous-objectif 1 : On démarre la tondeuse
 
-* Démarrer Game Maker et créer un nouveau projet
+* Démarrer le Game Engine (Game Maker / Construct 2) et créer un nouveau projet
 * Créer une scène basique comprenant "Bloc 1" représentant le sol, "Bloc 2" représentant un obstacle quelconque et "Bloc 3" représentant l'entité "Player"
 * Lancer la scène qui vient d'être créée -> Tout tombe / l'entité physique "Player" traverse le sol -> Sous-objectif 2
 
