@@ -2,6 +2,8 @@
 
 Réaliser un prototype jouable répondant aux critères basique et pragmatique du Game Concept
 
+
+_____________________________________________
 #### Sous-objectif 1 : La Map
 
 * Il faut qu'elle réponde aux core features du projet, c'est à dire : dynamisme, nervosité, fluidité et le plus important les wall jump. Le level design de la map prototype doit donc être réfléchis au préalable, pour que le testeur puisse s'essayer directement au point fort du déplacement du personnage et s’apercevoir rapidement si : Son approche convient, la prise en mains, le fun qu'il procure, son utilité vis-à-vis des autres core features.
