@@ -23,6 +23,6 @@ Les controles seront pour le moins basique. Le joueur aura deux touches pour se 
 
 La caméra ne révolutionne en rien, même si elle est encore en phase de réflexion. Pour le moment, elle est déterminé comme statique et englobant la totalité du terrain de jeu (donc prendra la résolution total du jeu).
 
-#### Ennemi
+#### Sous-objectif 3 : Ennemi
 
 * Le projet final se veut être un jeu versus jouable en ligne, le prototype quand à lui comportera des ennemis basiques pour les essais de tire. Se seront des entités physique se déplaçant latéralement sur des zones données (Patrouille), et tirant si un joueur rentre dans leur range.
