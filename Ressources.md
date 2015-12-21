@@ -22,3 +22,15 @@ _____________
 ###### Youtube
 
 * https://www.youtube.com/channel/UCxboW7x0jZqFdvMdCFKTMsQ -> GDQuest est une chaine youtube tenue par un game artist 2D (et développeur web et game designer), qui réalise énormement de vidéos de tout types sur les procédures de réalisation de jeux-vidéo.
+
+#### Méthodologie de travail & Cie
+
+###### Cycle en V
+
+* (Français ->) http://www.conception-informatique.com/cycle-en-v
+* (Français ->) http://www.geek-directeur-technique.com/2009/02/04/le-cycle-en-v
+
+###### Méthodes agiles
+
+* (Français ->) http://www.geek-directeur-technique.com/2009/02/12/Les-methodes-agiles
+* (Français ->) http://www.agiliste.fr/introduction-methodes-agiles/
