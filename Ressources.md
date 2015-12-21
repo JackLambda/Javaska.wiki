@@ -9,6 +9,11 @@ _____________
 
 #### Cours et apprentissage Game Design
 
+###### Les 3C
+
+* (Anglais ->) http://blog.digitaltutors.com/character-controls-camera-3cs-game-development/
+* (Français ->) http://omnilux.blog.lemonde.fr/2013/05/08/les-3-freres/
+
 ###### Youtube
 
 * https://www.youtube.com/channel/UCxboW7x0jZqFdvMdCFKTMsQ -> GDQuest est une chaine youtube tenue par un game artist 2D (et développeur web et game designer), qui réalise énormement de vidéos de tout types sur les procédures de réalisation de jeux-vidéo.
