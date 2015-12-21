@@ -1,7 +1,7 @@
 ## Page de ressources en vrac (Jeux, tuto, vidéos...)
 _____________
 
-#### Inspiration et analyse
+#### Inspiration et analyse de jeux-vidéo
 
 * Meat boy / Super meat boy -> Platformer 2D nerveux et dynamique, basé sur le die & try. Le personnage et ses mécaniques de déplacements sont très bien pensées, elles sont très facile à prendre en mains mais dispose de plusieurs subtilités. Ce sont ses subtilités (sticky walljump, strafe en l'air...) que le joueur se doit de maitriser si il veut parvenir à passer les niveaux montant en difficultés. Le lvl design est également bien conçu et chaque niveau possède plusieurs manières d'être terminé (Pas de skill -> lentement ; Skill -> rapidement). C'est alors que le faussée skill-based se crée.
-*
+* Maple Story -> MMORPG 2D Side-Scrolling. Méconnu en france mais énormement joué en asie et en NA. Son point fort est sa direction artistique très atypique, son contenu colossal et la customisation extrèmement varié disponible pour son personnage (coupe de cheveux, piercing, haut, bas, chaussures, dos, pets, skin d'armes...), customisation qui reste dans l'esprit de la direction artistique originale (on peut croiser des guerriers avec une armure de 3m² et une lance énorme comme des guerriers avec un polo, un jean et un oreiller en guise d'arme)
