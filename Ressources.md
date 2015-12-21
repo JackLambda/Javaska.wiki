@@ -21,7 +21,7 @@ _____________
 
 ###### De l'utilité d'un GDD
 
-(Français ->) http://www.lesforges.org/article/design-documents
+* (Français ->) http://www.lesforges.org/article/design-documents
 
 ###### Youtube
 
